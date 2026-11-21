@@ -17,6 +17,7 @@ My research spans **physics-based world modeling** and **embodied intelligence**
 
 <div class="home-news" markdown="1">
 
++ *2026.10:* 🎉 **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
 + *2026.09:* 🎉 We released [**InternW0-Δ**](https://internrobotics.github.io/InternW0-Delta/), a world-action model combining causal imprint with 4D-aware representation.
 + *2026.09:* 🎉 **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
 + *2026.05:* 🎉 **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
@@ -56,6 +57,28 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 
 <h1 id="publications" class="home-section-title home-section-title--works">📝 Research Papers</h1>
+
+<!-- HermiteTwin -->
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><img src='./images/teaser_videos/hermitetwin_demo.gif' alt="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation**
+
+[Kangrui Zhang](https://www.researchgate.net/profile/Kangrui-Zhang-2),
+**Mu Huang**,
+[Xing Shen](https://xingbaji.github.io/),
+[Tiantian Liu](https://tiantianliu.cn/),
+[Bo Ren<sup>†</sup>](https://ren-bo.net/)
+
+\[[Project Page](https://kangruiz.github.io/hermitetwin/)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ HermiteTwin builds digital twins of cloth and foam from multiview video, using a coarse bicubic Hermite shell to model deformation and dense material-space samples to resolve gripper contact.
+</div>
+
+</div>
+</div>
 
 <!-- GeoVerse -->
 
@@ -206,7 +229,7 @@ EMNLP 2023 main conference paper
 
 <div class="home-compact-list" markdown="1">
 
-+ **Reviewer:** ICML 2026, AAAI 2027, ICLR 2027.
++ **Reviewer:** ICML 2026 (golden reviewer), AAAI 2027, ICLR 2027.
 
 </div>
 
