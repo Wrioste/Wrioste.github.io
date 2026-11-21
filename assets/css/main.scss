@@ -144,6 +144,9 @@ body {
             object-fit: cover;
         }
         video {
+            display: block;
+            width: 100%;
+            height: auto;
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
@@ -409,6 +412,7 @@ body {
     padding-left: 1rem;
     padding-right: 1rem;
     position: absolute;
+    z-index: 2;
     margin-top: .5em;
     margin-left: -.5em;
     color: white;

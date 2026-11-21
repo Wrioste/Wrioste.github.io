@@ -60,7 +60,7 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <!-- HermiteTwin -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><img src='./images/teaser_videos/hermitetwin_demo.gif' alt="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"><source src='./images/teaser_videos/hermitetwin_demo.mp4' type='video/mp4'></video></div></div>
 <div class='paper-box-text' markdown="1">
 **HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation**
 
@@ -110,7 +110,7 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <!-- SoMA -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML, 2026</div><img src='./images/teaser_videos/SoMA_page.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="SoMA robotic soft-body manipulation simulation"><source src='./images/teaser_videos/SoMA_page_web.mp4' type='video/mp4'></video></div></div>
 <div class='paper-box-text' markdown="1">
 **SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation**
 
@@ -162,7 +162,7 @@ fast inverse inference within a unified framework for dissipative fluid systems.
 
 <!-- GausSim -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV, 2025</div><img src='./images/teaser_videos/gaussim_page.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV, 2025</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="GausSim elastic object simulation"><source src='./images/teaser_videos/gaussim_page_web.mp4' type='video/mp4'></video></div></div>
 <div class='paper-box-text' markdown="1">
 **GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects**
 
@@ -190,7 +190,7 @@ fast inverse inference within a unified framework for dissipative fluid systems.
 <div class='paper-box-text' markdown="1">
 **Prompt-based Logical Semantics Enhancement for Implicit Discourse Relation Recognition**
 
-[Chenxu Wang](),
+[Chenxu Wang](https://scholar.google.com/citations?user=g-mCh_sAAAAJ&hl=en),
 [Ping Jian<sup>†</sup>](https://pure.bit.edu.cn/zh/persons/ping-jian/),
 **Mu Huang**
 
@@ -243,7 +243,7 @@ EMNLP 2023 main conference paper
     <div class="internship-content">
       <div class="internship-heading">
         <a href="https://www.robbyant.com/">Robbyant</a>
-        <span>Lingbot-VA</span>
+        <span>LingBot-VA</span>
       </div>
       <div class="internship-meta">
         <span>2026 - Present</span>

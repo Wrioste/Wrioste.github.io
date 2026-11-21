@@ -1,20 +1,20 @@
 main:
-  - title: "About Me"
+  - title: "About"
     url: /#about-me
 
   - title: "News"
     url: /#news
 
-  - title: "Technical Reports"
+  - title: "Reports"
     url: /#technical-reports
 
-  - title: "Research Papers"
+  - title: "Papers"
     url: /#publications
 
-  - title: "Honors and Awards"
+  - title: "Honors"
     url: /#honors-and-awards
 
-  - title: "Community Services"
+  - title: "Services"
     url: /#community-services
 
   - title: "Internships"

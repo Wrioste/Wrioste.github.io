@@ -10,3 +10,14 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Ignore local scratch, temporary artifacts, and OS files
+.DS_Store
+.sass-cache/
+.codex-tmp/
+.codex_tmp/
+output/
+pptx_output/
+tmp/
+*.pptx
+*.inspect.ndjson
