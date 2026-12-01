@@ -17,11 +17,11 @@ My research spans **physics-based world modeling** and **embodied intelligence**
 
 <div class="home-news" markdown="1">
 
++ *2026.12:* 🎉 **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
 + *2026.10:* 🎉 **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
 + *2026.09:* 🎉 We released [**InternW0-Δ**](https://internrobotics.github.io/InternW0-Delta/), a world-action model combining causal imprint with 4D-aware representation.
 + *2026.09:* 🎉 **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
 + *2026.05:* 🎉 **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
-+ *2025.09:* 🎉 **Reversible GNS** was released on arXiv. We study reversible graph simulators for consistent bidirectional modeling of dissipative fluids.
 + *2025.06:* 🎉 **GausSim** was accepted to ICCV 2025. We explore Gaussian-based simulation for forecasting elastic object dynamics.
 + *2023.10:* 🎉 **PLSE** was accepted to EMNLP 2023 (*Oral*). We enhance discourse relation recognition with prompt-based logical semantics.
 
@@ -138,7 +138,7 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <!-- Reversible GNS -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2025</div><img src='./images/teaser_page/rgns_teaser_page.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI, 2027</div><img src='./images/teaser_page/rgns_teaser_page.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Reversible GNS for Dissipative Fluids with Consistent Bidirectional Dynamics**
 
