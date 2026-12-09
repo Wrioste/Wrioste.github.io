@@ -58,6 +58,37 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <h1 id="publications" class="home-section-title home-section-title--works">📝 Research Papers</h1>
 
+<!-- BiFlowGNN -->
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+  <div>
+    <div class="badge">AAAI, 2027</div>
+    <a href="./images/teaser_page/biflowgnn.webp?v=6" aria-label="View the full-size BiFlowGNN figure">
+      <img src="./images/teaser_page/biflowgnn.webp?v=6" alt="BiFlowGNN infers a plausible earlier fluid state from an N-shaped target and simulates it forward to recover the shape." width="100%">
+    </a>
+  </div>
+</div>
+<div class='paper-box-text' markdown="1">
+**BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics**
+
+**Mu Huang**,
+[Linning Xu](https://eveneveno.github.io/lnxu/),
+[Minyue Dai](https://jixiii.github.io/),
+[Yidi Shao](https://ftbabi.github.io/),
+[Bo Dai<sup>†</sup>](https://daibo.info/)
+
+\[[Paper](https://arxiv.org/abs/2509.22207)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ BiFlowGNN uses a single graph network to predict how fluids evolve and infer plausible earlier states from a target shape. It speeds up inverse inference by over 100× compared with optimization-based solvers.
+</div>
+
+</div>
+</div>
+<!-- BiFlowGNN -->
+
 <!-- HermiteTwin -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"><source src='./images/teaser_videos/hermitetwin_demo.mp4' type='video/mp4'></video></div></div>
@@ -135,30 +166,6 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 </div>
 <!-- SoMA -->
-
-<!-- Reversible GNS -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI, 2027</div><img src='./images/teaser_page/rgns_teaser_page.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**Reversible GNS for Dissipative Fluids with Consistent Bidirectional Dynamics**
-
-**Mu Huang**,
-[Linning Xu](https://eveneveno.github.io/lnxu/),
-[Minyue Dai](https://jixiii.github.io/),
-[Yidi Shao](https://ftbabi.github.io/),
-[Bo Dai<sup>†</sup>](https://daibo.info/)
-
-\[[Paper](https://arxiv.org/abs/2509.22207)\]
-{: .paper-links}
-
-<div class="paper-tldr" markdown="1">
-+ We built a reversible (bidirectional) graph network simulator that unifies forward dynamics prediction and
-fast inverse inference within a unified framework for dissipative fluid systems.
-</div>
-
-</div>
-</div>
-<!-- Reversible GNS -->
 
 <!-- GausSim -->
 
