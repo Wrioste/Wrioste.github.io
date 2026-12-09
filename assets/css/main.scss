@@ -55,6 +55,24 @@ body {
     margin-bottom: $indent-var / 2;
 }
 
+.page__content .research-interests {
+    margin: 1.2em 0 1.5em;
+    border-left: 3px solid #20b2aa;
+    padding: 0.2em 0 0.2em 1em;
+
+    p, ul {
+        margin: 0;
+    }
+
+    ul {
+        padding-left: 1.8em;
+    }
+
+    li {
+        margin: 0.4em 0 0;
+    }
+}
+
 .page__content .home-section-title {
     scroll-margin-top: calc(#{$masthead-height} + 1rem);
     margin-bottom: 0.7em;

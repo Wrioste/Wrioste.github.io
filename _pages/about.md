@@ -11,7 +11,14 @@ redirect_from:
 
 I am a Ph.D. student in Computer Science at [Fudan University](https://www.fudan.edu.cn/), advised by [Bo Dai](https://daibo.info/). I received my bachelor's degree from [Beijing Institute of Technology](https://www.bit.edu.cn/).
 
-My research spans **physics-based world modeling** and **embodied intelligence**. I build world models through real-to-sim reconstruction and physics simulation, and explore WAM, VLA, and agent harness for robots.
+<div class="research-interests" markdown="1">
+
+My research focuses on building **physically grounded intelligence** for **robots**.
+
+- **Agents and Policies for Robotics:** ARISE, [InternW0-Δ](https://internrobotics.github.io/InternW0-Delta/)
+- **Physics Simulation and Real-to-Sim:** [SoMA](https://city-super.github.io/SoMA/), [BiFlowGNN](https://arxiv.org/abs/2509.22207), [HermiteTwin](https://kangruiz.github.io/hermitetwin/), [GausSim](https://www.mmlab-ntu.com/project/gausim/index.html)
+
+</div>
 
 <h1 id="news" class="home-section-title">🔥 News</h1>
 
