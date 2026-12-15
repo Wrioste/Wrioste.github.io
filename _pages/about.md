@@ -24,15 +24,35 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <div class="home-news" markdown="1">
 
-+ *2026.12:* 🎉 **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
-+ *2026.11:* 🎉 **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
-+ *2026.09:* 🎉 We released [**InternW0-Δ**](https://internrobotics.github.io/InternW0-Delta/), a world-action model combining causal imprint with 4D-aware representation.
-+ *2026.09:* 🎉 **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
-+ *2026.05:* 🎉 **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
-+ *2025.06:* 🎉 **GausSim** was accepted to ICCV 2025. We explore Gaussian-based simulation for forecasting elastic object dynamics.
-+ *2023.10:* 🎉 **PLSE** was accepted to EMNLP 2023 (*Oral*). We enhance discourse relation recognition with prompt-based logical semantics.
++ *2026.12:* **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
++ *2026.11:* **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
++ *2026.09:* We released **InternW0-Δ**, a world-action model combining causal imprint with 4D-aware representation.
++ *2026.09:* **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
++ *2026.05:* **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
++ *2025.06:* **GausSim** was accepted to ICCV 2025. We explore Gaussian-based simulation for forecasting elastic object dynamics.
++ *2023.10:* **PLSE** was accepted to EMNLP 2023 (*Oral*). We enhance discourse relation recognition with prompt-based logical semantics.
 
 </div>
+
+<script>
+  (() => {
+    const list = document.querySelector('.home-news ul');
+    const visibleCount = 6;
+    if (!list || list.children.length <= visibleCount) return;
+
+    list.tabIndex = 0;
+    list.setAttribute('aria-labelledby', 'news');
+    const entries = Array.from(list.children).slice(0, visibleCount);
+    const fitNews = () => {
+      const top = entries[0].getBoundingClientRect().top;
+      const bottom = entries[visibleCount - 1].getBoundingClientRect().bottom;
+      list.style.setProperty('--news-height', Math.ceil(bottom - top) + 'px');
+    };
+    fitNews();
+    const observer = new ResizeObserver(fitNews);
+    entries.forEach(entry => observer.observe(entry));
+  })();
+</script>
 
 <h1 id="technical-reports" class="home-section-title home-section-title--works">🔖 Technical Reports</h1>
 

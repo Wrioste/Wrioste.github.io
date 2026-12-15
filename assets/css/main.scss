@@ -102,6 +102,14 @@ body {
     }
 }
 
+@media screen {
+    .page__content .home-news ul {
+        max-height: var(--news-height, none);
+        overflow-y: auto;
+        scrollbar-width: thin;
+    }
+}
+
 .sidebar .author__urls li {
     display: block;
 }
