@@ -110,6 +110,45 @@ body {
     }
 }
 
+@include breakpoint($large) {
+    #main:has(> .sidebar + .page) {
+        display: flex;
+        align-items: flex-start;
+
+        > .sidebar {
+            flex: 1;
+            position: sticky;
+            top: calc(#{$masthead-height} + 2em);
+            max-height: calc(100vh - #{$masthead-height} - 2em);
+            overflow-y: auto;
+            height: auto;
+            width: auto;
+            max-width: none;
+            padding: 0 1em;
+            // Include the space from the viewport edge to the main container.
+            margin: 0 0 0 calc(50% - 50vw);
+
+            > [itemtype="http://schema.org/Person"] {
+                max-width: 175px;
+                margin: 0 auto;
+            }
+
+            .author__name {
+                margin-bottom: 0;
+            }
+
+            .author__bio {
+                margin-top: 0.2em;
+            }
+        }
+
+        > .page {
+            width: span(10 of 12);
+            padding-left: 0;
+        }
+    }
+}
+
 .sidebar .author__urls li {
     display: block;
 }
