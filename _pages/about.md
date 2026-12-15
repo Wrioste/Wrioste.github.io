@@ -25,7 +25,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 <div class="home-news" markdown="1">
 
 + *2026.12:* 🎉 **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
-+ *2026.10:* 🎉 **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
++ *2026.11:* 🎉 **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
 + *2026.09:* 🎉 We released [**InternW0-Δ**](https://internrobotics.github.io/InternW0-Delta/), a world-action model combining causal imprint with 4D-aware representation.
 + *2026.09:* 🎉 **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
 + *2026.05:* 🎉 **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
@@ -108,6 +108,7 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 [Tiantian Liu](https://tiantianliu.cn/),
 [Bo Ren<sup>†</sup>](https://ren-bo.net/)
 
+\[[Paper](https://arxiv.org/abs/2611.27282)\]&nbsp;
 \[[Project Page](https://kangruiz.github.io/hermitetwin/)\]
 {: .paper-links}
 
@@ -243,7 +244,7 @@ EMNLP 2023 main conference paper
 
 <div class="home-compact-list" markdown="1">
 
-+ **Reviewer:** ICML 2026 (golden reviewer), AAAI 2027, ICLR 2027.
++ **Reviewer:** ICML (golden reviewer), AAAI, ICLR, CVPR, RSS.
 
 </div>
 
@@ -252,12 +253,12 @@ EMNLP 2023 main conference paper
 <div class="internship-timeline">
   <div class="internship-card">
     <div class="internship-logo internship-logo--robbyant">
-      <img src="./images/robbyant_blue.jpeg" alt="Robbyant logo">
+      <img src="./images/robbyant_blue.jpeg" alt="RobbyAnt logo">
     </div>
     <div class="internship-content">
       <div class="internship-heading">
-        <a href="https://www.robbyant.com/">Robbyant</a>
-        <span>LingBot-VA</span>
+        <a href="https://www.robbyant.com/">RobbyAnt</a>
+        <span>LingBot</span>
       </div>
       <div class="internship-meta">
         <span>2026 - Present</span>
