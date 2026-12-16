@@ -473,6 +473,24 @@ body {
     }
 }
 
+#arise, #real2gym {
+    row-gap: 1em;
+}
+
+#arise .paper-box-image a, #real2gym .paper-box-image a {
+    display: block;
+    max-width: 400px;
+    // Keep the padding white when dark mode recolors the link background.
+    background: white url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=");
+    padding: 1.425em 0.5em 0.5em;
+    box-shadow: 3px 3px 6px #888;
+
+    img {
+        display: block;
+        box-shadow: none;
+    }
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;

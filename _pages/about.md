@@ -15,7 +15,7 @@ I am a Ph.D. student in Computer Science at [Fudan University](https://www.fudan
 
 My research focuses on building **physically grounded intelligence** for **robots**.
 
-- **Agents and Policies for Robotics:** ARISE, [InternW0-Δ](https://internrobotics.github.io/InternW0-Delta/)
+- **Agents and Policies for Robotics:** [ARISE](https://arxiv.org/abs/2612.24235), [InternW0-Δ](https://internrobotics.github.io/InternW0-Delta/)
 - **Physics Simulation and Real-to-Sim:** [SoMA](https://city-super.github.io/SoMA/), [BiFlowGNN](https://arxiv.org/abs/2509.22207), [HermiteTwin](https://kangruiz.github.io/hermitetwin/), [GausSim](https://www.mmlab-ntu.com/project/gausim/index.html)
 
 </div>
@@ -24,9 +24,11 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <div class="home-news" markdown="1">
 
++ *2026.12:* We released **ARISE**, a self-improving robot agent that rehearses and refines proposed actions before execution.
 + *2026.12:* **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
 + *2026.11:* **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
 + *2026.09:* We released **InternW0-Δ**, a world-action model combining causal imprint with 4D-aware representation.
++ *2026.09:* We released **Real2Gym**, a framework that turns videos into interactive simulations for sim-to-real skill learning.
 + *2026.09:* **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
 + *2026.05:* **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
 + *2025.06:* **GausSim** was accepted to ICCV 2025. We explore Gaussian-based simulation for forecasting elastic object dynamics.
@@ -85,6 +87,39 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <h1 id="publications" class="home-section-title home-section-title--works">📝 Research Papers</h1>
 
+<!-- ARISE -->
+
+<div class='paper-box' id="arise">
+<div class='paper-box-image'>
+  <div>
+    <div class="badge">arXiv, 2026</div>
+    <a href="./images/teaser_page/arise-full.png" aria-label="View the complete ARISE overview">
+      <img src="./images/teaser_page/arise.png" alt="ARISE action rehearsal pipeline, a robot correcting its motion to hang a mug, and results on RoboTwin, RoboDojo and a physical robot." width="100%">
+    </a>
+  </div>
+</div>
+<div class='paper-box-text' markdown="1">
+**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**
+
+**Mu Huang**,
+[Yubin Hu<sup>†</sup>](https://scholar.google.com/citations?user=swN2J1QAAAAJ&hl=en),
+[Liangjun Xing](https://bb0928.github.io/),
+[Kerui Ren](https://cskrren.github.io/),
+[Tao Lu](https://inspirelt.github.io/),
+[Bo Dai<sup>†</sup>](https://daibo.info/),
+[Yinghao Xu](https://justimyhxu.github.io/)
+
+\[[Paper](https://arxiv.org/abs/2612.24235)\]&nbsp;
+\[[Code](https://github.com/Wrioste/ARISE)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ ARISE brings physical reasoning to robot manipulation. A vision-language model rehearses and refines proposed actions before execution, guided by a self-evolving skill tree that accumulates and shares physical knowledge across tasks, policies, and robot embodiments without retraining.
+</div>
+
+</div>
+</div>
+
 <!-- BiFlowGNN -->
 
 <div class='paper-box'>
@@ -134,6 +169,42 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 
 <div class="paper-tldr" markdown="1">
 + HermiteTwin builds digital twins of cloth and foam from multiview video, using a coarse bicubic Hermite shell to model deformation and dense material-space samples to resolve gripper contact.
+</div>
+
+</div>
+</div>
+
+<!-- Real2Gym -->
+
+<div class='paper-box' id="real2gym">
+<div class='paper-box-image'>
+  <div>
+    <div class="badge">arXiv, 2026</div>
+    <a href="./images/teaser_page/real2gym.png" aria-label="View the full-size Real2Gym figure">
+      <img src="./images/teaser_page/real2gym.png" alt="A human demonstrates how to put away a mug. An agent practices in a reconstructed scene and transfers the skill to a real robot." width="100%">
+    </a>
+  </div>
+</div>
+<div class='paper-box-text' markdown="1">
+**Real2Gym: Building Gyms from Videos, Bringing Skills to Robots**
+
+[Kerui Ren<sup>\*</sup>](https://cskrren.github.io/),
+[Yingxiang Xu<sup>\*</sup>](https://github.com/LeoX0808),
+[Kaiwen Song](https://kevin2000a.github.io/),
+[Linning Xu](https://eveneveno.github.io/lnxu/),
+**Mu Huang**,
+[Bo Dai](https://daibo.info/),
+[Mulin Yu<sup>†</sup>](https://mulinyu.github.io/),
+[Tao&nbsp;Lu<sup>†</sup>](https://inspirelt.github.io/)
+
+\[[Paper](https://arxiv.org/abs/2609.37089)\]&nbsp;
+\[[Project Page](https://real2gym.github.io/)\]&nbsp;
+\[[Real2Sim](https://github.com/real2gym/Real2Gym)\]&nbsp;
+\[[Agent](https://github.com/real2gym/R2G_Agent)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ Real2Gym turns videos of people and robots performing tasks into interactive simulations where agents can practice those tasks. Agents learn from successes and failures in simulation and reuse those skills on real robots.
 </div>
 
 </div>
