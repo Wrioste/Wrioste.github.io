@@ -5,10 +5,7 @@ main:
   - title: "News"
     url: /#news
 
-  - title: "Reports"
-    url: /#technical-reports
-
-  - title: "Papers"
+  - title: "Publications"
     url: /#publications
 
   - title: "Honors"

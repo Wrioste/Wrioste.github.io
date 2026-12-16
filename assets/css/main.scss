@@ -80,12 +80,78 @@ body {
     border-bottom: 1px solid $border-color;
 }
 
-.page__content .home-section-title--works {
-    margin-bottom: 0.7em * 2 / 3;
+.paper-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em 98px;
+    scroll-margin-top: calc(#{$masthead-height} + 1rem);
+    padding-bottom: 0.75em;
+    border-bottom: 1px solid $border-color;
 
-    + .paper-box {
-        padding-top: 2em * 2 / 3;
+    h1 { margin: 0; }
+}
+
+.paper-filters:not([hidden]) {
+    --track: #f0f2f5;
+    --tile: #fff;
+    --ink: #494e52;
+    --accent: #204e9e;
+    --hover: #eaf2ff;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 9px;
+    background: var(--track);
+
+    button {
+        background: none;
+        border: 1px solid transparent;
+        border-radius: 6px;
+        padding: 4px 14px;
+        font: inherit;
+        font-size: 15px;
+        line-height: 20px;
+        white-space: nowrap;
+        color: var(--ink);
+        cursor: pointer;
+        transition: background-color 140ms, color 140ms;
+
+        &:hover {
+            background: var(--hover);
+            color: var(--accent);
+        }
+
+        &[aria-pressed="true"] {
+            background: var(--tile);
+            color: var(--accent);
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.13);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 1px;
+        }
     }
+
+    @media (max-width: 480px) {
+        width: 100%;
+        gap: 1px;
+
+        button {
+            flex: auto;
+            font-size: clamp(12px, 3.5vw, 15px);
+            padding: 6px 3px;
+        }
+    }
+}
+
+.paper-list > .paper-box {
+    scroll-margin-top: #{$masthead-height};
+    &[hidden] { display: none; }
+    &:not(:has(~ .paper-box:not([hidden]))) { border-bottom: 0; }
 }
 
 .page__content .home-news,
@@ -286,40 +352,6 @@ body {
 
 }
 
-.paper-box--last {
-    border-bottom: 0;
-}
-
-.technical-report {
-    .paper-box-image > a {
-        display: block;
-        width: 100%;
-    }
-
-    .report-title,
-    .report-team {
-        font-size: 1.05em;
-    }
-
-    .report-team {
-        color: #23364d;
-        font-weight: 400;
-    }
-
-    .paper-box-image img {
-        display: block;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 2 / 1;
-        object-fit: contain;
-    }
-
-    .paper-box-text {
-        min-width: 0;
-        overflow-wrap: break-word;
-    }
-}
-
 .paper-tldr {
     margin-top: 0.65em;
 
@@ -501,4 +533,6 @@ body {
     color: white;
     background-color: #00369f;
     font-size: .8em;
+
+    &--report { background-color: #8b3040; }
 }

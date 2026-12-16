@@ -56,40 +56,22 @@ My research focuses on building **physically grounded intelligence** for **robot
   })();
 </script>
 
-<h1 id="technical-reports" class="home-section-title home-section-title--works">🔖 Technical Reports</h1>
-
-<div class="paper-box paper-box--last technical-report">
-  <div class="paper-box-image">
-    <a href="https://internrobotics.github.io/InternW0-Delta/" aria-label="InternW0-Delta project page">
-      <img src="./images/teaser_page/internw0_delta_teaser.png" alt="InternW0-Delta overview: multi-source data, world-action modeling, benchmark evaluations, and real-world manipulation" width="2400" height="1200" loading="lazy">
-    </a>
-  </div>
-  <div class="paper-box-text" markdown="1">
-<p class="report-title"><strong>InternW0-Δ: A World Action Model Bridging Predictive Dynamics
-and Actions with 20K+ Hours of Open Data</strong></p>
-
-<p class="report-team">Physical Intelligence Team · Contributed to post-training</p>
-
-\[[Blog](https://internrobotics.github.io/InternW0-Delta/)\]&nbsp;
-\[[Paper](https://arxiv.org/abs/2609.31394)\]&nbsp;
-\[[Code](https://github.com/InternRobotics/InternW0-Delta)\]&nbsp;
-\[[Hugging Face](https://huggingface.co/collections/InternRobotics/internw0)\]
-{: .paper-links}
-
-
-<div class="paper-tldr" markdown="1">
-+ A world-action model that jointly learns visual dynamics and robot actions, combining Causal Imprint with 4D-aware representation distillation for manipulation with grippers and dexterous hands.
-</div>
-
-
+<div id="publications" class="paper-heading">
+  <h1>📝 Publications</h1>
+  <div class="paper-filters" role="group" aria-label="Filter publications" hidden>
+    <button type="button" data-filter="selected">Selected</button>
+    <button type="button" data-filter="robotics">Robotics</button>
+    <button type="button" data-filter="physics">Physics Simulation</button>
+    <button type="button" data-filter="all">All</button>
   </div>
 </div>
 
-<h1 id="publications" class="home-section-title home-section-title--works">📝 Research Papers</h1>
+<!-- Card order sets the order in every view. All includes untagged papers. -->
+<div class="paper-list">
 
 <!-- ARISE -->
 
-<div class='paper-box' id="arise">
+<div class="paper-box" data-tags="selected robotics" id="arise">
 <div class='paper-box-image'>
   <div>
     <div class="badge">arXiv, 2026</div>
@@ -120,9 +102,37 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 </div>
 
+<!-- SoMA -->
+
+<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">ICML, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="SoMA robotic soft-body manipulation simulation"><source src='./images/teaser_videos/SoMA_page_web.mp4' type='video/mp4'></video></div></div>
+<div class='paper-box-text' markdown="1">
+**SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation**
+
+**Mu Huang**,
+[Hui Wang](https://hhuiwangg.github.io/),
+[Kerui Ren](https://cskrren.github.io/),
+[Linning Xu](https://eveneveno.github.io/lnxu/),
+[Yunsong Zhou](https://zhouyunsong.github.io/),
+[Mulin Yu](https://mulinyu.github.io/),
+[Bo Dai<sup>†</sup>](https://daibo.info/),
+[Jiangmiao Pang](https://oceanpang.github.io/)
+
+\[[Paper](https://arxiv.org/abs/2602.02402)\]&nbsp;
+\[[Project Page](https://city-super.github.io/SoMA/)\]
+\[[Code](https://github.com/Wrioste/SoMA)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ SoMA is a Gaussian-splat world simulator for real-world robotic soft-body manipulation, enabling action-conditioned, stable long-horizon simulation with multi-view-consistent rendering.
+</div>
+
+</div>
+</div>
+<!-- SoMA -->
+
 <!-- BiFlowGNN -->
 
-<div class='paper-box'>
+<div class="paper-box" data-tags="selected physics">
 <div class='paper-box-image'>
   <div>
     <div class="badge">AAAI, 2027</div>
@@ -151,9 +161,38 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 <!-- BiFlowGNN -->
 
+<!-- InternW0-Δ -->
+
+<div class="paper-box" id="technical-reports" data-tags="selected robotics">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge badge--report">Tech Report, 2026</div>
+      <a href="https://internrobotics.github.io/InternW0-Delta/" aria-label="InternW0-Delta project page">
+        <img src="./images/teaser_page/internw0_delta_teaser.png" alt="InternW0-Delta overview: multi-source data, world-action modeling, benchmark evaluations, and real-world manipulation" width="100%" loading="lazy">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+**InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data**
+
+InternW0-Δ Team · Contributed to post-training
+
+\[[Blog](https://internrobotics.github.io/InternW0-Delta/)\]&nbsp;
+\[[Paper](https://arxiv.org/abs/2609.31394)\]&nbsp;
+\[[Code](https://github.com/InternRobotics/InternW0-Delta)\]&nbsp;
+\[[Hugging Face](https://huggingface.co/collections/InternRobotics/internw0)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ A world-action model that jointly learns visual dynamics and robot actions, combining Causal Imprint with 4D-aware representation distillation for manipulation with grippers and dexterous hands.
+</div>
+
+  </div>
+</div>
+
 <!-- HermiteTwin -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"><source src='./images/teaser_videos/hermitetwin_demo.mp4' type='video/mp4'></video></div></div>
+<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"><source src='./images/teaser_videos/hermitetwin_demo.mp4' type='video/mp4'></video></div></div>
 <div class='paper-box-text' markdown="1">
 **HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation**
 
@@ -174,9 +213,33 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 </div>
 
+<!-- GausSim -->
+
+<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">ICCV, 2025</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="GausSim elastic object simulation"><source src='./images/teaser_videos/gaussim_page_web.mp4' type='video/mp4'></video></div></div>
+<div class='paper-box-text' markdown="1">
+**GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects**
+
+[Yidi Shao](https://ftbabi.github.io/),
+**Mu Huang**,
+[Chen Change Loy](https://www.mmlab-ntu.com/person/ccloy/index.html),
+[Bo Dai<sup>†</sup>](https://daibo.info/)
+
+\[[Paper](https://arxiv.org/pdf/2412.17804)\]&nbsp;
+\[[Project Page](https://www.mmlab-ntu.com/project/gausim/index.html)\]&nbsp;
+\[[Code](https://github.com/ftbabi/GausSim_ICCV2025)\]
+{: .paper-links}
+
+<div class="paper-tldr" markdown="1">
++ GausSim models real-world elastic-object dynamics with Gaussian Splats and continuum-mechanics constraints for physically plausible forecasting.
+</div>
+
+</div>
+</div>
+<!-- GausSim -->
+
 <!-- Real2Gym -->
 
-<div class='paper-box' id="real2gym">
+<div class="paper-box" data-tags="robotics" id="real2gym">
 <div class='paper-box-image'>
   <div>
     <div class="badge">arXiv, 2026</div>
@@ -238,61 +301,9 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 <!-- GeoVerse -->
 
-<!-- SoMA -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="SoMA robotic soft-body manipulation simulation"><source src='./images/teaser_videos/SoMA_page_web.mp4' type='video/mp4'></video></div></div>
-<div class='paper-box-text' markdown="1">
-**SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation**
-
-**Mu Huang**,
-[Hui Wang](https://hhuiwangg.github.io/),
-[Kerui Ren](https://cskrren.github.io/),
-[Linning Xu](https://eveneveno.github.io/lnxu/),
-[Yunsong Zhou](https://zhouyunsong.github.io/),
-[Mulin Yu](https://mulinyu.github.io/),
-[Bo Dai<sup>†</sup>](https://daibo.info/),
-[Jiangmiao Pang](https://oceanpang.github.io/)
-
-\[[Paper](https://arxiv.org/abs/2602.02402)\]&nbsp;
-\[[Project Page](https://city-super.github.io/SoMA/)\]
-\[[Code](https://github.com/Wrioste/SoMA)\]
-{: .paper-links}
-
-<div class="paper-tldr" markdown="1">
-+ SoMA is a Gaussian-splat world simulator for real-world robotic soft-body manipulation, enabling action-conditioned, stable long-horizon simulation with multi-view-consistent rendering.
-</div>
-
-</div>
-</div>
-<!-- SoMA -->
-
-<!-- GausSim -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV, 2025</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="GausSim elastic object simulation"><source src='./images/teaser_videos/gaussim_page_web.mp4' type='video/mp4'></video></div></div>
-<div class='paper-box-text' markdown="1">
-**GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects**
-
-[Yidi Shao](https://ftbabi.github.io/),
-**Mu Huang**,
-[Chen Change Loy](https://www.mmlab-ntu.com/person/ccloy/index.html),
-[Bo Dai<sup>†</sup>](https://daibo.info/)
-
-\[[Paper](https://arxiv.org/pdf/2412.17804)\]&nbsp;
-\[[Project Page](https://www.mmlab-ntu.com/project/gausim/index.html)\]&nbsp;
-\[[Code](https://github.com/ftbabi/GausSim_ICCV2025)\]
-{: .paper-links}
-
-<div class="paper-tldr" markdown="1">
-+ GausSim models real-world elastic-object dynamics with Gaussian Splats and continuum-mechanics constraints for physically plausible forecasting.
-</div>
-
-</div>
-</div>
-<!-- GausSim -->
-
 <!-- PLSE -->
 
-<div class='paper-box paper-box--last'><div class='paper-box-image'><div><div class="badge">EMNLP, 2023, Oral</div><img src='./images/teaser_page/PLSE-001.jpeg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP, 2023, Oral</div><img src='./images/teaser_page/PLSE-001.jpeg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Prompt-based Logical Semantics Enhancement for Implicit Discourse Relation Recognition**
 
@@ -311,6 +322,42 @@ and Actions with 20K+ Hours of Open Data</strong></p>
 </div>
 </div>
 <!-- PLSE -->
+
+</div>
+
+<script>
+(() => {
+  const filters = document.querySelector('.paper-filters');
+  const buttons = filters.querySelectorAll('button');
+  const papers = document.querySelectorAll('.paper-list > .paper-box');
+
+  function showPapers(filter) {
+    buttons.forEach(button => {
+      button.setAttribute('aria-pressed', button.dataset.filter === filter);
+    });
+    papers.forEach(paper => {
+      const tags = (paper.dataset.tags || '').split(' ');
+      paper.hidden = filter !== 'all' && !tags.includes(filter);
+    });
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => showPapers(button.dataset.filter));
+  });
+  function revealLinkedPaper() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target && target.matches('.paper-list > .paper-box[hidden]')) {
+      showPapers('all');
+      target.scrollIntoView();
+    }
+  }
+
+  showPapers('selected');
+  revealLinkedPaper();
+  window.addEventListener('hashchange', revealLinkedPaper);
+  filters.hidden = false;
+})();
+</script>
 
 <!-- **Prompt-based Logical Semantics Enhancement for Implicit Discourse Relation Recognition** \\
 _Chenxu Wang, [Ping Jian](https://scholar.google.com/citations?user=fpyIDJUAAAAJ),_ **Mu Huang** \\
