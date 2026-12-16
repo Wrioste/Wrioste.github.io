@@ -473,11 +473,11 @@ body {
     }
 }
 
-#arise, #real2gym {
+#arise {
     row-gap: 1em;
 }
 
-#arise .paper-box-image a, #real2gym .paper-box-image a {
+#arise .paper-box-image a {
     display: block;
     max-width: 400px;
     // Keep the padding white when dark mode recolors the link background.
