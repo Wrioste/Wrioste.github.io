@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Mu Huang · 访问统计</title>
+  <style>
+    :root {
+      --bg-soft: #f8fafc; --ink: #0f172a; --body: #334155; --muted: #64748b;
+      --border: #e2e8f0; --teal: #0f766e; --teal-mid: #0d9488; --teal-soft: #f0fdfa;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--body); font: 16px/1.6 system-ui, sans-serif; }
+    button { cursor: pointer; font: inherit; }
+    a { color: var(--teal); }
+    body { background: var(--bg-soft); font-variant-numeric: tabular-nums; }
+    main { max-width: 940px; margin: auto; padding: 48px 24px; }
+    header, .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    header { padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    header strong { color: var(--teal); font-size: 1.25rem; }
+    h1, h2, b { color: var(--ink); line-height: 1.35; }
+    h1 { margin: 36px 0 6px; font-size: 1.65rem; }
+    h2 { margin: 0; font-size: 1rem; }
+    p, small { margin: 0; color: var(--muted); font-size: .85rem; }
+    button, section { background: white; border: 1px solid var(--border); border-radius: 12px; }
+    button { padding: 7px 16px; color: var(--body); font-size: .9rem; }
+    button:disabled { opacity: .55; cursor: default; }
+    button:hover { border-color: var(--teal-mid); }
+    #totals { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin: 22px 0 16px; }
+    #totals button { text-align: left; padding: 16px 20px; }
+    button[aria-pressed="true"] { background: var(--teal-soft); border-color: var(--teal); color: var(--teal); }
+    b { display: block; font-size: clamp(1.35rem,3vw,2rem); margin-top: 8px; overflow-wrap: anywhere; }
+    [aria-pressed="true"] b { color: inherit; }
+    section { padding: 24px; }
+    .row { flex-wrap: wrap; }
+    #ranges { display: flex; flex-wrap: wrap; gap: 4px; }
+    #ranges button { padding: 6px 10px; font-size: .82rem; border-radius: 8px; }
+    #period { margin-top: 14px; }
+    #chart { display: flex; overflow-x: auto; margin: 16px 0 12px; padding-bottom: 6px; }
+    #history { margin-bottom: 12px; }
+    #history[hidden] { display: none; }
+    #history button { padding: 5px 12px; font-size: .82rem; }
+    .day { flex: 1 0 52px; text-align: center; font-size: .82rem; }
+    .day div { height: 168px; display: flex; flex-direction: column; align-items: center; justify-content: end; border-bottom: 1px solid var(--border); margin-bottom: 8px; }
+    .day i { width: 48%; max-width: 48px; border-radius: 4px 4px 0 0; background: var(--teal); margin-top: 6px; }
+    .day.today { font-weight: 700; color: var(--teal); }
+    footer { margin: 20px 0; }
+    footer p+p { margin-top: 6px; }
+    @media (max-width: 650px) {
+      main { padding: 22px 14px; }
+      #totals { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+      #totals button, section { padding: 14px 10px; }
+      .day { font-size: .72rem; }
+      #ranges { width: 100%; }
+      #ranges button { flex: auto; padding: 7px 3px; }
+      .day { flex-basis: calc(100% / 7); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong>Mu Huang</strong><button id="refresh" type="button">刷新数据</button></header>
+    <h1>个人主页访问统计</h1>
+    <p id="status" role="status">正在读取数据…</p>
+    <div id="totals" role="group" aria-label="选择累计指标查看每日趋势">
+      <button data-key="views" aria-pressed="true">主页访问<b>—</b></button>
+      <button data-key="paper" aria-pressed="false">论文点击<b>—</b></button>
+      <button data-key="github" aria-pressed="false">代码点击<b>—</b></button>
+      <button data-key="project" aria-pressed="false">项目页点击<b>—</b></button>
+    </div>
+    <section>
+      <div class="row">
+        <h2 id="metric">主页访问</h2>
+        <div id="ranges" role="group" aria-label="时间范围">
+          <button data-days="7" aria-pressed="true">近 7 天</button>
+          <button data-days="30" aria-pressed="false">近 30 天</button>
+          <button data-days="90" aria-pressed="false">近 90 天</button>
+          <button data-days="0" aria-pressed="false">全部历史</button>
+        </div>
+      </div>
+      <p id="period" role="status"></p>
+      <div id="chart" tabindex="0" role="region" aria-label="每日次数"></div>
+      <div id="history" class="row" hidden>
+        <button id="older">更早</button>
+        <button id="newer">更近</button>
+      </div>
+      <p id="note"></p>
+    </section>
+    <footer>
+      <p>上方为累计次数。每次打开或刷新主页计一次。点击量按论文列表中的论文、代码仓库和项目页链接汇总，同一链接在简介中的点击也计入。</p>
+      <p>数据来自 <a href="https://countapi.mileshilliard.com/" target="_blank" rel="noopener noreferrer">Count API</a>。计数公开可读写，仅供参考，不代表独立访客数。查看此页不增加计数。</p>
+    </footer>
+    <noscript>请启用 JavaScript 查看统计。</noscript>
+  </main>
+  <script type="module" src="stats.js"></script>
+</body>
+</html>

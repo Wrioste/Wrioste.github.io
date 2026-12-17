@@ -1,3 +1,5 @@
-<!-- start custom analytics snippet -->
-
-<!-- end custom analytics snippet -->
+{% if page.url == "/" %}
+<script type="module">
+  import("/visits.js").then(({ trackPage }) => trackPage()).catch(() => {});
+</script>
+{% endif %}
