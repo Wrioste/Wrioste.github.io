@@ -92,6 +92,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 [Yinghao Xu](https://justimyhxu.github.io/)
 
 \[[Paper](https://arxiv.org/abs/2612.24235)\]&nbsp;
+\[[Project Page](https://robbyant-research.github.io/ARISE/)\]
 \[[Code](https://github.com/Wrioste/ARISE)\]
 {: .paper-links}
 
