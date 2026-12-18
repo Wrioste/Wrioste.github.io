@@ -25,9 +25,9 @@ My research focuses on building **physically grounded intelligence** for **robot
 <div class="home-news" markdown="1">
 
 + *2026.12:* We released **ARISE**, a self-improving robot agent that rehearses and refines proposed actions before execution.
-+ *2026.12:* **InternW0-Δ** was accepted to ICLR 2026. The model jointly learns to predict how a scene changes and how a robot should act.
++ *2026.12:* **InternW0-Δ** was accepted to ICLR 2027. The model jointly learns to predict how a scene changes and how a robot should act.
 + *2026.12:* **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
-+ *2026.12:* **GeoVerse** was accepted to ICLR 2026. We generate new views from sparse images while keeping the scene geometry consistent.
++ *2026.12:* **GeoVerse** was accepted to ICLR 2027. We generate new views from sparse images while keeping the scene geometry consistent.
 + *2026.11:* **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
 + *2026.09:* We released **Real2Gym**, a framework that turns videos into interactive simulations for sim-to-real skill learning.
 + *2026.05:* **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
@@ -166,7 +166,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <div class="paper-box" id="technical-reports" data-tags="selected robotics">
 {% include paper-media.html
-  badge="ICLR 2026, Tech Report"
+  badge="ICLR 2027, Tech Report"
   report=true
   video="./images/teaser_videos/internw0_delta_demo.mp4"
   poster="./images/teaser_page/internw0_delta_poster.webp"
@@ -284,7 +284,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <div class='paper-box'>
 {% include paper-media.html
-  badge="ICLR 2026"
+  badge="ICLR 2027"
   image="./images/teaser_page/geoverse_teaser.png"
   alt="GeoVerse spatial memory expanding from two input views through successive rounds of novel view synthesis"
 %}
