@@ -25,11 +25,11 @@ My research focuses on building **physically grounded intelligence** for **robot
 <div class="home-news" markdown="1">
 
 + *2026.12:* We released **ARISE**, a self-improving robot agent that rehearses and refines proposed actions before execution.
++ *2026.12:* **InternW0-Δ** was accepted to ICLR 2026. The model jointly learns to predict how a scene changes and how a robot should act.
 + *2026.12:* **BiFlowGNN** was accepted to AAAI 2027. We study bidirectional graph simulators for amortized inverse reasoning in dissipative fluids.
++ *2026.12:* **GeoVerse** was accepted to ICLR 2026. We generate new views from sparse images while keeping the scene geometry consistent.
 + *2026.11:* **HermiteTwin** was released on arXiv. We reconstruct digital twins of cloth and foam from multiview video of a robot manipulating them.
-+ *2026.09:* We released **InternW0-Δ**, a world-action model combining causal imprint with 4D-aware representation.
 + *2026.09:* We released **Real2Gym**, a framework that turns videos into interactive simulations for sim-to-real skill learning.
-+ *2026.09:* **GeoVerse** was released. A framework for world-consistent novel view synthesis in geometric latent space.
 + *2026.05:* **SoMA** was accepted to ICML 2026. We build a physically grounded world simulator for robotic soft-body manipulation.
 + *2025.06:* **GausSim** was accepted to ICCV 2025. We explore Gaussian-based simulation for forecasting elastic object dynamics.
 + *2023.10:* **PLSE** was accepted to EMNLP 2023 (*Oral*). We enhance discourse relation recognition with prompt-based logical semantics.
@@ -167,7 +167,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 <div class="paper-box" id="technical-reports" data-tags="selected robotics">
   <div class="paper-box-image">
     <div>
-      <div class="badge badge--report">Tech Report, 2026</div>
+      <div class="badge badge--report">ICLR 2026, Tech Report</div>
       <a href="https://internrobotics.github.io/InternW0-Delta/" aria-label="InternW0-Delta project page">
         <img src="./images/teaser_page/internw0_delta_teaser.png" alt="InternW0-Delta overview: multi-source data, world-action modeling, benchmark evaluations, and real-world manipulation" width="100%" loading="lazy">
       </a>
@@ -276,7 +276,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- GeoVerse -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><img src='./images/teaser_page/geoverse_teaser.png' alt="GeoVerse spatial memory expanding from two input views through successive rounds of novel view synthesis" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='./images/teaser_page/geoverse_teaser.png' alt="GeoVerse spatial memory expanding from two input views through successive rounds of novel view synthesis" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space**
 
