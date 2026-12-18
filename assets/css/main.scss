@@ -269,19 +269,6 @@ body {
         display: flex;
         width: 100%;
         order: 2;
-        img {
-            max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
-        }
-        video {
-            display: block;
-            width: 100%;
-            height: auto;
-            max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
-        }
     }
     
     .paper-box-text{
@@ -509,30 +496,29 @@ body {
     row-gap: 1em;
 }
 
-#arise .paper-box-image a {
-    display: block;
+.paper-media {
+    // Anchor every badge to the rendered image or video.
+    position: relative;
+    width: 100%;
     max-width: 400px;
-    // Keep the padding white when dark mode recolors the link background.
-    background: white url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=");
-    padding: 1.425em 0.5em 0.5em;
-    box-shadow: 3px 3px 6px #888;
 
-    img {
+    img, video {
         display: block;
-        box-shadow: none;
+        width: 100%;
+        height: auto;
+        box-shadow: 3px 3px 6px #888;
     }
-}
 
-.badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
-    position: absolute;
-    z-index: 2;
-    margin-top: .5em;
-    margin-left: -.5em;
-    color: white;
-    background-color: #00369f;
-    font-size: .8em;
+    .badge {
+        position: absolute;
+        top: .5em;
+        left: -.5em;
+        z-index: 2;
+        padding: 0 1rem;
+        color: white;
+        background-color: #00369f;
+        font-size: .8em;
 
-    &--report { background-color: #8b3040; }
+        &--report { background-color: #8b3040; }
+    }
 }

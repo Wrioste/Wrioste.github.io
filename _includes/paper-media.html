@@ -1,0 +1,12 @@
+<div class="paper-box-image">
+  <div class="paper-media">
+    <div class="badge{% if include.report %} badge--report{% endif %}">{{ include.badge | escape }}</div>
+    {% if include.video %}
+      <video autoplay loop muted playsinline preload="metadata" aria-label="{{ include.alt | escape }}"{% if include.poster %} poster="{{ include.poster | escape }}"{% endif %}>
+        <source src="{{ include.video | escape }}" type="video/mp4">
+      </video>
+    {% else %}
+      <img src="{{ include.image | escape }}" alt="{{ include.alt | escape }}"{% if include.lazy %} loading="lazy"{% endif %}>
+    {% endif %}
+  </div>
+</div>

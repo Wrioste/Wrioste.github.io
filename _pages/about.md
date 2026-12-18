@@ -15,7 +15,7 @@ I am a Ph.D. student in Computer Science at [Fudan University](https://www.fudan
 
 My research focuses on building **physically grounded intelligence** for **robots**.
 
-- **Agents and Policies for Robotics:** [ARISE](https://arxiv.org/abs/2612.24235), [InternW0-Δ](https://internrobotics.github.io/InternW0-Delta/)
+- **Agents and Policies for Robotics:** [ARISE](https://arxiv.org/abs/2612.24235), [InternW0-Δ](https://sage-physicalai.github.io/InternW0-Delta/)
 - **Physics Simulation and Real-to-Sim:** [SoMA](https://city-super.github.io/SoMA/), [BiFlowGNN](https://arxiv.org/abs/2509.22207), [HermiteTwin](https://kangruiz.github.io/hermitetwin/), [GausSim](https://www.mmlab-ntu.com/project/gausim/index.html)
 
 </div>
@@ -72,14 +72,12 @@ My research focuses on building **physically grounded intelligence** for **robot
 <!-- ARISE -->
 
 <div class="paper-box" data-tags="selected robotics" id="arise">
-<div class='paper-box-image'>
-  <div>
-    <div class="badge">arXiv, 2026</div>
-    <a href="./images/teaser_page/arise-full.png" aria-label="View the complete ARISE overview">
-      <img src="./images/teaser_page/arise.png" alt="ARISE action rehearsal pipeline, a robot correcting its motion to hang a mug, and results on RoboTwin, RoboDojo and a physical robot." width="100%">
-    </a>
-  </div>
-</div>
+{% include paper-media.html
+  badge="arXiv, 2026"
+  video="./images/teaser_videos/arise_demo.mp4"
+  poster="./images/teaser_page/arise-b6.webp"
+  alt="ARISE corrects a robot’s motion to hang a mug, followed by four real-world manipulation tasks."
+%}
 <div class='paper-box-text' markdown="1">
 **ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**
 
@@ -105,7 +103,12 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <!-- SoMA -->
 
-<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">ICML, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="SoMA robotic soft-body manipulation simulation"><source src='./images/teaser_videos/SoMA_page_web.mp4' type='video/mp4'></video></div></div>
+<div class="paper-box" data-tags="selected physics">
+{% include paper-media.html
+  badge="ICML, 2026"
+  video="./images/teaser_videos/SoMA_page_web.mp4"
+  alt="SoMA robotic soft-body manipulation simulation"
+%}
 <div class='paper-box-text' markdown="1">
 **SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation**
 
@@ -134,14 +137,11 @@ My research focuses on building **physically grounded intelligence** for **robot
 <!-- BiFlowGNN -->
 
 <div class="paper-box" data-tags="selected physics">
-<div class='paper-box-image'>
-  <div>
-    <div class="badge">AAAI, 2027</div>
-    <a href="./images/teaser_page/biflowgnn.webp?v=6" aria-label="View the full-size BiFlowGNN figure">
-      <img src="./images/teaser_page/biflowgnn.webp?v=6" alt="BiFlowGNN infers a plausible earlier fluid state from an N-shaped target and simulates it forward to recover the shape." width="100%">
-    </a>
-  </div>
-</div>
+{% include paper-media.html
+  badge="AAAI, 2027"
+  image="./images/teaser_page/biflowgnn.webp?v=6"
+  alt="BiFlowGNN infers a plausible earlier fluid state from an N-shaped target and simulates it forward to recover the shape."
+%}
 <div class='paper-box-text' markdown="1">
 **BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics**
 
@@ -165,21 +165,20 @@ My research focuses on building **physically grounded intelligence** for **robot
 <!-- InternW0-Δ -->
 
 <div class="paper-box" id="technical-reports" data-tags="selected robotics">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge badge--report">ICLR 2026, Tech Report</div>
-      <a href="https://internrobotics.github.io/InternW0-Delta/" aria-label="InternW0-Delta project page">
-        <img src="./images/teaser_page/internw0_delta_teaser.png" alt="InternW0-Delta overview: multi-source data, world-action modeling, benchmark evaluations, and real-world manipulation" width="100%" loading="lazy">
-      </a>
-    </div>
-  </div>
-  <div class="paper-box-text" markdown="1">
+{% include paper-media.html
+  badge="ICLR 2026, Tech Report"
+  report=true
+  video="./images/teaser_videos/internw0_delta_demo.mp4"
+  poster="./images/teaser_page/internw0_delta_poster.webp"
+  alt="InternW0-Δ robots put bread in a toaster, stack cups, transfer a test tube and pour water using grippers and dexterous hands."
+%}
+<div class="paper-box-text" markdown="1">
 **InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data**
 
 InternW0-Δ Team · Contributed to post-training
 
-\[[Blog](https://internrobotics.github.io/InternW0-Delta/)\]&nbsp;
 \[[Paper](https://arxiv.org/abs/2609.31394)\]&nbsp;
+\[[Project Page](https://sage-physicalai.github.io/InternW0-Delta/)\]&nbsp;
 \[[Code](https://github.com/InternRobotics/InternW0-Delta)\]&nbsp;
 \[[Hugging Face](https://huggingface.co/collections/InternRobotics/internw0)\]
 {: .paper-links}
@@ -193,7 +192,12 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- HermiteTwin -->
 
-<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">arXiv, 2026</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"><source src='./images/teaser_videos/hermitetwin_demo.mp4' type='video/mp4'></video></div></div>
+<div class="paper-box" data-tags="selected physics">
+{% include paper-media.html
+  badge="arXiv, 2026"
+  video="./images/teaser_videos/hermitetwin_demo.mp4"
+  alt="HermiteTwin reconstructs a deformable object from multiview video and simulates its response to a robot grasp"
+%}
 <div class='paper-box-text' markdown="1">
 **HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation**
 
@@ -216,7 +220,12 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- GausSim -->
 
-<div class="paper-box" data-tags="selected physics"><div class='paper-box-image'><div><div class="badge">ICCV, 2025</div><video autoplay loop muted playsinline preload="metadata" width="100%" aria-label="GausSim elastic object simulation"><source src='./images/teaser_videos/gaussim_page_web.mp4' type='video/mp4'></video></div></div>
+<div class="paper-box" data-tags="selected physics">
+{% include paper-media.html
+  badge="ICCV, 2025"
+  video="./images/teaser_videos/gaussim_page_web.mp4"
+  alt="GausSim elastic object simulation"
+%}
 <div class='paper-box-text' markdown="1">
 **GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects**
 
@@ -241,14 +250,11 @@ InternW0-Δ Team · Contributed to post-training
 <!-- Real2Gym -->
 
 <div class="paper-box" data-tags="robotics" id="real2gym">
-<div class='paper-box-image'>
-  <div>
-    <div class="badge">arXiv, 2026</div>
-    <a href="./images/teaser_page/real2gym.png" aria-label="View the full-size Real2Gym figure">
-      <img src="./images/teaser_page/real2gym.png" alt="A human demonstrates how to put away a mug. An agent practices in a reconstructed scene and transfers the skill to a real robot." width="100%">
-    </a>
-  </div>
-</div>
+{% include paper-media.html
+  badge="arXiv, 2026"
+  image="./images/teaser_page/real2gym.png"
+  alt="A human demonstrates how to put away a mug. An agent practices in a reconstructed scene and transfers the skill to a real robot."
+%}
 <div class='paper-box-text' markdown="1">
 **Real2Gym: Building Gyms from Videos, Bringing Skills to Robots**
 
@@ -276,7 +282,12 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- GeoVerse -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='./images/teaser_page/geoverse_teaser.png' alt="GeoVerse spatial memory expanding from two input views through successive rounds of novel view synthesis" width="100%"></div></div>
+<div class='paper-box'>
+{% include paper-media.html
+  badge="ICLR 2026"
+  image="./images/teaser_page/geoverse_teaser.png"
+  alt="GeoVerse spatial memory expanding from two input views through successive rounds of novel view synthesis"
+%}
 <div class='paper-box-text' markdown="1">
 **GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space**
 
@@ -304,7 +315,12 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- PLSE -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP, 2023, Oral</div><img src='./images/teaser_page/PLSE-001.jpeg' alt="sym" width="100%"></div></div>
+<div class='paper-box'>
+{% include paper-media.html
+  badge="EMNLP, 2023, Oral"
+  image="./images/teaser_page/PLSE-001.jpeg"
+  alt="sym"
+%}
 <div class='paper-box-text' markdown="1">
 **Prompt-based Logical Semantics Enhancement for Implicit Discourse Relation Recognition**
 
