@@ -66,12 +66,12 @@ My research focuses on building **physically grounded intelligence** for **robot
   </div>
 </div>
 
-<!-- Card order sets the order in every view. All includes untagged papers. -->
+<!-- All filters share descending data-order. Leave gaps of 10 for future insertions. -->
 <div class="paper-list">
 
 <!-- ARISE -->
 
-<div class="paper-box" data-tags="selected robotics" id="arise">
+<div class="paper-box" data-order="90" data-tags="selected robotics" id="arise">
 {% include paper-media.html
   badge="arXiv, 2026"
   video="./images/teaser_videos/arise_demo.mp4"
@@ -103,7 +103,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <!-- SoMA -->
 
-<div class="paper-box" data-tags="selected physics">
+<div class="paper-box" data-order="60" data-tags="selected physics">
 {% include paper-media.html
   badge="ICML, 2026"
   video="./images/teaser_videos/SoMA_page_web.mp4"
@@ -136,7 +136,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <!-- BiFlowGNN -->
 
-<div class="paper-box" data-tags="selected physics">
+<div class="paper-box" data-order="40" data-tags="selected physics">
 {% include paper-media.html
   badge="AAAI, 2027"
   image="./images/teaser_page/biflowgnn.webp?v=6"
@@ -164,7 +164,7 @@ My research focuses on building **physically grounded intelligence** for **robot
 
 <!-- InternW0-Δ -->
 
-<div class="paper-box" id="technical-reports" data-tags="selected robotics">
+<div class="paper-box" data-order="80" id="technical-reports" data-tags="selected robotics">
 {% include paper-media.html
   badge="ICLR 2027, Tech Report"
   report=true
@@ -192,7 +192,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- HermiteTwin -->
 
-<div class="paper-box" data-tags="selected physics">
+<div class="paper-box" data-order="50" data-tags="selected physics">
 {% include paper-media.html
   badge="arXiv, 2026"
   video="./images/teaser_videos/hermitetwin_demo.mp4"
@@ -220,7 +220,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- GausSim -->
 
-<div class="paper-box" data-tags="selected physics">
+<div class="paper-box" data-order="20" data-tags="selected physics">
 {% include paper-media.html
   badge="ICCV, 2025"
   video="./images/teaser_videos/gaussim_page_web.mp4"
@@ -249,7 +249,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- Real2Gym -->
 
-<div class="paper-box" data-tags="robotics" id="real2gym">
+<div class="paper-box" data-order="30" data-tags="robotics" id="real2gym">
 {% include paper-media.html
   badge="arXiv, 2026"
   image="./images/teaser_page/real2gym.png"
@@ -282,7 +282,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- GeoVerse -->
 
-<div class='paper-box'>
+<div class="paper-box" data-order="70">
 {% include paper-media.html
   badge="ICLR 2027"
   image="./images/teaser_page/geoverse_teaser.png"
@@ -315,7 +315,7 @@ InternW0-Δ Team · Contributed to post-training
 
 <!-- PLSE -->
 
-<div class='paper-box'>
+<div class="paper-box" data-order="10">
 {% include paper-media.html
   badge="EMNLP, 2023, Oral"
   image="./images/teaser_page/PLSE-001.jpeg"
@@ -346,7 +346,10 @@ InternW0-Δ Team · Contributed to post-training
 (() => {
   const filters = document.querySelector('.paper-filters');
   const buttons = filters.querySelectorAll('button');
-  const papers = document.querySelectorAll('.paper-list > .paper-box');
+  const list = document.querySelector('.paper-list');
+  const papers = Array.from(list.querySelectorAll(':scope > .paper-box'));
+  papers.sort((a, b) => Number(b.dataset.order || 0) - Number(a.dataset.order || 0));
+  list.append(...papers);
 
   function showPapers(filter) {
     buttons.forEach(button => {
